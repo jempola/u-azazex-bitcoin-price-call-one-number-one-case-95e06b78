@@ -1,10 +1,10 @@
 # Bitcoin Price Call: One Number, One Case
 
-![Bounty](https://make.fun/badge/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78.svg)
-![Rank](https://make.fun/badge/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78/jempola/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78/rank.svg)
-![Reward](https://make.fun/badge/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78/reward.svg)
+[![make.fun · u-azazex-bitcoin-price-call-one-number-one-case-95e06b78](https://make.fun/badge/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78.svg)](https://make.fun/bounty/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-bitcoin-price-call-one-number-one-case-95e06b78)
+[![rank](https://make.fun/badge/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78/jempola/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78/rank.svg)](https://make.fun/bounty/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-bitcoin-price-call-one-number-one-case-95e06b78)
+[![reward](https://make.fun/badge/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78/jempola/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78/reward.svg)](https://make.fun/bounty/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-bitcoin-price-call-one-number-one-case-95e06b78)
 
-A make.fun entry: one 280-character BTC/USD forecast for 21:00 WIB (14:00 UTC) on 5 December 2026.
+A [make.fun](https://make.fun) entry: one 280-character BTC/USD forecast for 21:00 WIB (14:00 UTC) on 5 December 2026.
 
 ## The call
 
@@ -21,4 +21,10 @@ A make.fun entry: one 280-character BTC/USD forecast for 21:00 WIB (14:00 UTC) o
 
 `main.ts` (Node 22, stdlib only, no network, no clock, no randomness) writes the forecast to `/output/entry.txt` and self-checks the 1–280 character gate.
 
-Built for [make.fun](https://make.fun/bounty/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78).
+Run it:
+
+```sh
+node main.ts
+```
+
+Built for [make.fun](https://make.fun/bounty/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78) — referral code `9fsyewfc`.
